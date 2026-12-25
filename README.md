@@ -4,4 +4,4 @@ Video cerita interaktif tentang menjaga kebersihan kelas dan sekolah, untuk sisw
 
 Mainkan: https://annassaktinusantara-create.github.io/misi-sekolah-bersih/
 
-Repositori ini hanya berisi hasil jadi yang siap dimainkan. Suara narator: ElevenLabs (elevenlabs.io). Musik: Pixabay.
+Repositori ini hanya berisi hasil jadi yang siap dimainkan. Suara: ElevenLabs (elevenlabs.io). Musik: Pixabay.
